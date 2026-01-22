@@ -1,0 +1,1 @@
+export function exit(exitName, exitPayload, callback) {}
