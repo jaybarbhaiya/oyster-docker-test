@@ -1,0 +1,15 @@
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        image:
+          - node:20-alpine
+          - node:20-slim
+          - node:20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t test --build-arg BASE=${{ matrix.image }} .
+      - run: docker run --rm test
