@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@sap/oyster-runtime": "^2.0.1"
+    "@sap/oyster-runtime": "^2.0.1",
+    "@sap/oyster-sdk-js": "^2.0.1"
   }
 }
